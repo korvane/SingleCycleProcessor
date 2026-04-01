@@ -1,0 +1,452 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/ELECTRONICS/CPE/LABS/CPE1510/lab1/simulation/qsim
+Eadder
+Z1 w1774453668
+Z2 DPx4 ieee 16 vital_primitives 0 22 G>kiXP8Q9dRClKfK1Zn7j1
+Z3 DPx11 fiftyfivenm 21 fiftyfivenm_atom_pack 0 22 7d5Xo;QBOkc31OfQTzSXV0
+Z4 DPx4 ieee 12 vital_timing 0 22 J>EBealN09f8GzldA[z2>3
+Z5 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z6 DPx4 ieee 14 std_logic_1164 0 22 eNV`TJ_GofJTzYa?f<@Oe1
+Z7 DPx11 fiftyfivenm 22 fiftyfivenm_components 0 22 IfY7Mh2WPBc;@7U@3<I^[0
+R0
+Z8 8SingleCycleProcessor.vho
+Z9 FSingleCycleProcessor.vho
+l0
+L34
+V_49jEAg4_LU[Y;Bi=cKJG1
+!s100 S?XPf5EB_IOn0lDRkSY=:2
+Z10 OV;C;10.5b;63
+32
+Z11 !s110 1774453669
+!i10b 1
+Z12 !s108 1774453669.000000
+Z13 !s90 -work|work|SingleCycleProcessor.vho|
+Z14 !s107 SingleCycleProcessor.vho|
+!i113 1
+Z15 o-work work
+Z16 tExplicit 1 CvgOpt 0
+Astructure
+R2
+R3
+R4
+R5
+R6
+R7
+DEx4 work 5 adder 0 22 _49jEAg4_LU[Y;Bi=cKJG1
+l215
+L42
+V^@1[X38cJPA4DZ;E[iNLW3
+!s100 2oVZM2dm9=gh9E@ho772O2
+R10
+32
+R11
+!i10b 1
+R12
+R13
+R14
+!i113 1
+R15
+R16
+Eadder_vhd_vec_tst
+Z17 w1774453667
+R5
+R6
+R0
+Z18 8Waveform_scp.vwf.vht
+Z19 FWaveform_scp.vwf.vht
+l0
+L31
+V=]:R@kWdmoeVM2F^f0obR2
+!s100 W@P29ViX2i>LenPHJ=HFD2
+R10
+32
+R11
+!i10b 1
+R12
+Z20 !s90 -work|work|Waveform_scp.vwf.vht|
+Z21 !s107 Waveform_scp.vwf.vht|
+!i113 1
+R15
+R16
+Aadder_arch
+R5
+R6
+DEx4 work 17 adder_vhd_vec_tst 0 22 =]:R@kWdmoeVM2F^f0obR2
+l46
+L33
+V<I]6_17j]Xl]`eo:zJAIb3
+!s100 g@d3o7fi:9WGOXO2GJ4A_1
+R10
+32
+R11
+!i10b 1
+R12
+R20
+R21
+!i113 1
+R15
+R16
+Ereg32
+Z22 w1773196452
+R3
+R7
+R2
+Z23 DPx6 altera 11 dffeas_pack 0 22 :S1C`o89Vbe5bV6`:6CaB3
+R4
+R5
+R6
+Z24 DPx6 altera 28 altera_primitives_components 0 22 z?[99Tn<@QGNik3V1c6ah1
+R0
+R8
+R9
+l0
+L36
+VNiYDNO=kf@UC=Wj<XVAVZ2
+!s100 cZ5M4cM3JFoP`h1<DEo=L3
+R10
+32
+Z25 !s110 1773196453
+!i10b 1
+Z26 !s108 1773196453.000000
+R13
+R14
+!i113 1
+R15
+R16
+Astructure
+R3
+R7
+R2
+R23
+R4
+R5
+R6
+R24
+DEx4 work 5 reg32 0 22 NiYDNO=kf@UC=Wj<XVAVZ2
+l162
+L46
+V9:h1WP<HlBK6hJJACFDaF0
+!s100 Hbk7ZETfRmnE1QS0XAb?U1
+R10
+32
+R25
+!i10b 1
+R26
+R13
+R14
+!i113 1
+R15
+R16
+Ereg32_vhd_vec_tst
+Z27 w1773196451
+R5
+R6
+R0
+Z28 8Waveform_reg32.vwf.vht
+Z29 FWaveform_reg32.vwf.vht
+l0
+L31
+VmOZca9;GkTc:FV]fEY`Cc0
+!s100 VFVRL1@QS2QM0g^lU;m^A2
+R10
+32
+R25
+!i10b 1
+R26
+Z30 !s90 -work|work|Waveform_reg32.vwf.vht|
+Z31 !s107 Waveform_reg32.vwf.vht|
+!i113 1
+R15
+R16
+Areg32_arch
+R5
+R6
+DEx4 work 17 reg32_vhd_vec_tst 0 22 mOZca9;GkTc:FV]fEY`Cc0
+l50
+L33
+VU5PY:mg6if_TB3@]ekd3F1
+!s100 SVHzX9<YfZS[CaU2blnmL3
+R10
+32
+R25
+!i10b 1
+R26
+R30
+R31
+!i113 1
+R15
+R16
+Eregfile
+Z32 w1773246370
+R3
+R7
+R2
+R23
+R4
+R5
+R6
+R24
+R0
+R8
+R9
+l0
+L36
+VnH89?5[?g]GG?IR<<olh=1
+!s100 H>IM_P;efJoQCzldz3l?[2
+R10
+32
+!s110 1773246372
+!i10b 1
+Z33 !s108 1773246372.000000
+R13
+R14
+!i113 1
+R15
+R16
+Astructure
+R3
+R7
+R2
+R23
+R4
+R5
+R6
+R24
+DEx4 work 7 regfile 0 22 nH89?5[?g]GG?IR<<olh=1
+l1253
+L52
+VF0TahmJ2[DcPXYSNZi8fl3
+!s100 HiLKWha?QI;H4JQQVZ@WR0
+R10
+32
+Z34 !s110 1773246373
+!i10b 1
+R33
+R13
+R14
+!i113 1
+R15
+R16
+Eregfile_vhd_vec_tst
+Z35 w1773246368
+R5
+R6
+R0
+Z36 8Waveform_regfile.vwf.vht
+Z37 FWaveform_regfile.vwf.vht
+l0
+L31
+VYj8JCaOV6:mAek;CZWF9>0
+!s100 ?n@?mn7=Yojf[46EKg1<F2
+R10
+32
+R34
+!i10b 1
+Z38 !s108 1773246373.000000
+Z39 !s90 -work|work|Waveform_regfile.vwf.vht|
+Z40 !s107 Waveform_regfile.vwf.vht|
+!i113 1
+R15
+R16
+Aregfile_arch
+R5
+R6
+DEx4 work 19 regfile_vhd_vec_tst 0 22 Yj8JCaOV6:mAek;CZWF9>0
+l62
+L33
+V;zCl9oG[adLYSTJQcm0=[0
+!s100 n@7:A?=oV]^Z8N:X7;QUX1
+R10
+32
+R34
+!i10b 1
+R38
+R39
+R40
+!i113 1
+R15
+R16
+Erotator
+Z41 w1773692973
+R2
+R3
+R4
+R5
+R6
+R7
+R0
+R8
+R9
+l0
+L34
+VGgP_eAHfLdDU5_FQc4GoV3
+!s100 Fo1nRH3VBEC42ViZ1]bm[2
+R10
+32
+Z42 !s110 1773692975
+!i10b 1
+Z43 !s108 1773692975.000000
+R13
+R14
+!i113 1
+R15
+R16
+Astructure
+R2
+R3
+R4
+R5
+R6
+R7
+DEx4 work 7 rotator 0 22 GgP_eAHfLdDU5_FQc4GoV3
+l262
+L42
+Vd:mLASZO6[^fUZN>fLcVe2
+!s100 ZGgVdCA;>?9DbU`2VQIg13
+R10
+32
+R42
+!i10b 1
+R43
+R13
+R14
+!i113 1
+R15
+R16
+Erotator_vhd_vec_tst
+Z44 w1773692971
+R5
+R6
+R0
+Z45 8Waveform_rotator.vwf.vht
+Z46 FWaveform_rotator.vwf.vht
+l0
+L31
+Vj6_1:Lm=d1B^OPdL8I@eQ1
+!s100 `fzP]zEL6`hmiZO2`2c9E0
+R10
+32
+R42
+!i10b 1
+R43
+Z47 !s90 -work|work|Waveform_rotator.vwf.vht|
+Z48 !s107 Waveform_rotator.vwf.vht|
+!i113 1
+R15
+R16
+Arotator_arch
+R5
+R6
+DEx4 work 19 rotator_vhd_vec_tst 0 22 j6_1:Lm=d1B^OPdL8I@eQ1
+l46
+L33
+V9AUcX;VRQTTW8cVCdD5HJ2
+!s100 :NYA7J3]]VI9jefSN?oc50
+R10
+32
+R42
+!i10b 1
+R43
+R47
+R48
+!i113 1
+R15
+R16
+Escp
+Z49 w1774813850
+R3
+R7
+R2
+R23
+R4
+R5
+R6
+R24
+R0
+R8
+R9
+l0
+L36
+VYcCEc8h6LjQO:kYS7KCN;3
+!s100 S<=e3C>KL18THS4_BBV>@1
+R10
+32
+Z50 !s110 1774813851
+!i10b 1
+Z51 !s108 1774813851.000000
+R13
+R14
+!i113 1
+R15
+R16
+Astructure
+R3
+R7
+R2
+R23
+R4
+R5
+R6
+R24
+DEx4 work 3 scp 0 22 YcCEc8h6LjQO:kYS7KCN;3
+l3596
+L66
+V^<>RZTAIB5Lh0cjEBC1Mf0
+!s100 K71T1o>]eeP0ndg3[TTY=2
+R10
+32
+R50
+!i10b 1
+R51
+R13
+R14
+!i113 1
+R15
+R16
+Escp_vhd_vec_tst
+Z52 w1774813848
+R5
+R6
+R0
+R18
+R19
+l0
+L31
+VQ=>6FaCOc72BUJHa^^C0>0
+!s100 ]LElbVJ4e:iToBKa<mO<S1
+R10
+32
+Z53 !s110 1774813852
+!i10b 1
+Z54 !s108 1774813852.000000
+R20
+R21
+!i113 1
+R15
+R16
+Ascp_arch
+R5
+R6
+Z55 DEx4 work 15 scp_vhd_vec_tst 0 22 Q=>6FaCOc72BUJHa^^C0>0
+l90
+L33
+Z56 Vd]KnE8Ffz2l25:lcCc6MZ0
+Z57 !s100 ^KQlRhAD@]:MoS0l53UPl2
+R10
+32
+R53
+!i10b 1
+R54
+R20
+R21
+!i113 1
+R15
+R16

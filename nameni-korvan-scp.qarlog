@@ -1,0 +1,39 @@
+Quartus Prime Archive log --	C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/nameni-korvan-scp.qarlog
+
+Archive:	C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/nameni-korvan-scp.qar
+Date:		Sun Mar 29 02:38:20 2026
+Quartus Prime		18.1.0 Build 625 09/12/2018 SJ Lite Edition
+
+	=========== Files Selected: ===========
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/SingleCycleProcessor.qpf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/SingleCycleProcessor.qsf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/Waveform_Adder.vwf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/Waveform_alu.vwf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/Waveform_control.vwf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/Waveform_cpsr.vwf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/Waveform_extender.vwf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/Waveform_reg32.vwf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/Waveform_regfile.vwf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/Waveform_rotator.vwf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/Waveform_scp.vwf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/adder.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/alu.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/busmux4to1.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/control.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/cpsr.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/decode.bdf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/dmem.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/execute.bdf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/extender.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/fetch.bdf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/irom.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/reg32.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/regfile.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/rotator.vhd
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/scp.bdf
+C:/ELECTRONICS/CPE/LABS/CPE1510/lab1/shifter.vhd
+c:/intelfpga_lite/18.1/quartus/bin64/assignment_defaults.qdf
+	======= Total: 28 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.
